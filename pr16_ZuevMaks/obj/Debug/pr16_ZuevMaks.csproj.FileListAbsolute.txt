@@ -1,0 +1,15 @@
+C:\Zuev\pr16_ZuevMaks\obj\Debug\pr16_ZuevMaks.csproj.AssemblyReference.cache
+C:\Zuev\pr16_ZuevMaks\obj\Debug\App.g.cs
+C:\Zuev\pr16_ZuevMaks\obj\Debug\pr16_ZuevMaks_MarkupCompile.cache
+C:\Zuev\pr16_ZuevMaks\bin\Debug\pr16_ZuevMaks.exe.config
+C:\Zuev\pr16_ZuevMaks\bin\Debug\pr16_ZuevMaks.exe
+C:\Zuev\pr16_ZuevMaks\bin\Debug\pr16_ZuevMaks.pdb
+C:\Zuev\pr16_ZuevMaks\obj\Debug\MainWindow.g.cs
+C:\Zuev\pr16_ZuevMaks\obj\Debug\pr16_ZuevMaks_MarkupCompile.lref
+C:\Zuev\pr16_ZuevMaks\obj\Debug\MainWindow.baml
+C:\Zuev\pr16_ZuevMaks\obj\Debug\pr16_ZuevMaks.g.resources
+C:\Zuev\pr16_ZuevMaks\obj\Debug\pr16_ZuevMaks.Properties.Resources.resources
+C:\Zuev\pr16_ZuevMaks\obj\Debug\pr16_ZuevMaks.csproj.GenerateResource.cache
+C:\Zuev\pr16_ZuevMaks\obj\Debug\pr16_ZuevMaks.csproj.CoreCompileInputs.cache
+C:\Zuev\pr16_ZuevMaks\obj\Debug\pr16_ZuevMaks.exe
+C:\Zuev\pr16_ZuevMaks\obj\Debug\pr16_ZuevMaks.pdb
